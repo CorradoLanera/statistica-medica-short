@@ -780,6 +780,13 @@
     "text": "Varianza (formula alternativa)\nSui libri, o da chi vi ha insegnato statistica prima, potreste trovare anche questa formula s2=(∑i=1nxi2)−nx‾2n−1s^2=\\frac{(\\sum_{i=1}^n x_i^2) - n\\bar{x}^2}{n-1}\nPer la tecnica autoanalitica si ha ∑i=15xi2=1772+…+2262=201360\\sum_{i=1}^5 x_i^2 = 177^2+\\ldots+226^2=201360 s2=201360−5×20024=1360/4=340s^2 = \\frac{201360 - 5 \\times 200^2}{4}= 1360/4=340\n\nIl risultato è lo stesso; cambia il lavoro alla calcolatrice. Sui 5 valori dell’autoanalitica:\n\n\n\n\n\n\n\n\n\n\nDa annotare\nTasti\nSequenza sulla calcolatrice\n\n\n\n\nDefinizione\n10 (5 scarti, 5 quadrati)\n58\n(177−200)x² + … + (226−200)x² = ÷ 4 =\n\n\nFormula alternativa\n5 (i quadrati)\n35\n177x² + … + 226x² − 5 × 200x² = ÷ 4 =\n\n\n\nSembra conveniente: meno tasti e meno numeri da annotare. Ma…"
   },
   {
+    "objectID": "slides/02-descrittive.html#formula-alternativa-non-usatela",
+    "href": "slides/02-descrittive.html#formula-alternativa-non-usatela",
+    "title": "Statistica Medica",
+    "section": "Formula alternativa: non usatela",
+    "text": "Formula alternativa: non usatela\nSe l’ultimo valore fosse 228 invece di 226, la media sarebbe 200.4, e la varianza vera 366.8. Arrotondando la media a 200:\n\n\n\n\n\n\n\n\n\n\nCalcolo con la media arrotondata\ns2s^2\n\n\n\n\nDefinizione\n(−23)2+(−7)2+(−5)2+92+2824=14684\\dfrac{(-23)^2 + (-7)^2 + (-5)^2 + 9^2 + 28^2}{4} = \\dfrac{1468}{4}\n367\n\n\nFormula alternativa\n202268−5×20024=22684\\dfrac{202268 - 5 \\times 200^2}{4} = \\dfrac{2268}{4}\n567\n\n\n\n\nCon la definizione, arrotondare la media sposta di poco il risultato; con la formula alternativa lo stravolge, perché sottrae due numeri grandi e quasi uguali.\n\nSe trovate questa formula, o vi suggeriscono di usarla, NON usatela: usate sempre la definizione."
+  },
+  {
     "objectID": "slides/02-descrittive.html#misure-di-variabilità-coefficiente-di-variazione",
     "href": "slides/02-descrittive.html#misure-di-variabilità-coefficiente-di-variazione",
     "title": "Statistica Medica",
@@ -827,6 +834,13 @@
     "title": "Statistica Medica",
     "section": "Percentili (esempio decimale)",
     "text": "Percentili (esempio decimale)\nSi calcoli il 2020° percentile del campione del BMI su 9 soggetti.\n\n\n\n\n\n\n\n\nid\nbmi\n\n\n\n\n1\n4\n23.3\n\n\n2\n9\n24.9\n\n\n3\n7\n26.4\n\n\n4\n1\n30.4\n\n\n5\n8\n31.4\n\n\n6\n6\n31.7\n\n\n7\n5\n32.9\n\n\n8\n3\n41.6\n\n\n9\n2\n42.6\n\n\n\n\n\n\n\nSi calcola k=np/100k=np/100, pari a:\n\n20° percentile (p/100 = 0.2): 9×0.2=1.89 \\times 0.2 = 1.8\n\n(È un valore decimale, quindi) Si trova il primo numero intero superiore a 1.8: che è 2\nIl 20° percentile è il 22° (secondo) valore (ordinato!); ovvero, 24.9."
+  },
+  {
+    "objectID": "slides/02-descrittive.html#range-interquartile-iqr",
+    "href": "slides/02-descrittive.html#range-interquartile-iqr",
+    "title": "Statistica Medica",
+    "section": "Range interquartile (IQR)",
+    "text": "Range interquartile (IQR)\nIQR=Q3−Q1\\text{IQR} = Q_3 - Q_1\n\n\n\n\n\n\n\n\n\n\nRange massimale\nIQR\n\n\n\n\nDefinizione\nmassimo − minimo\nQ3−Q1Q_3 - Q_1\n\n\nChe cosa contiene\ntutte le osservazioni (100%)\nil 50% centrale delle osservazioni, fra Q1Q_1 e Q3Q_3\n\n\nMagnesio (n=100n = 100)\n360.3 − 43 = 317.3\n323.95 − 215.35 = 108.6\n\n\nSe il 43 fosse scritto 4.3\n360.3 − 4.3 = 356\n323.95 − 215.35 = 108.6 (non cambia)\n\n\nValori estremi\nmolto sensibile\nnon sensibile"
   },
   {
     "objectID": "slides/02-descrittive.html#sondaggio-2",
@@ -892,6 +906,13 @@
     "text": "Dati continui: istogramma\nPer il calcolo dell’istogramma, la tabella delle frequenze deve essere estesa\n\n\n\n\n\n\n\n\n\n\nGruppi\nPunto medio mim_i\nFrequenza\nAmpiezza\nDensità\n\n\n\n\n[y1,y2)[y_1, y_2)\ny1+y22\\frac{y_1+y_2}{2}\nf1f_1\na1=y2−y1a_1 = y_2-y_1\nf1n*a1\\frac{f_1}{n*a_1}\n\n\n⋮\\vdots\n⋮\\vdots\n⋮\\vdots\n⋮\\vdots\n⋮\\vdots\n\n\n[yk,yk+1)[y_k, y_{k+1})\nyk+yk+12\\frac{y_k+y_{k+1}}{2}\nfkf_k\nak=yk+1−yka_k = y_{k+1}-y_k\nfkn*ak\\frac{f_k}{n*a_k}\n\n\n\nLa densità è la frequenza relativa divisa per l’ampiezza: l’area di ogni barra è la frequenza relativa del suo gruppo, e l’area totale dell’istogramma è 1."
   },
   {
+    "objectID": "slides/02-descrittive.html#istogramma-tabella-e-grafico",
+    "href": "slides/02-descrittive.html#istogramma-tabella-e-grafico",
+    "title": "Statistica Medica",
+    "section": "Istogramma: tabella e grafico",
+    "text": "Istogramma: tabella e grafico\n\n\n\n\n\n\n\n\nGruppo\nmim_i\nfif_i\nfi/nf_i/n\naia_i\nDensità\n\n\n\n\n[ 43.0,168.9)\n105.95\n13\n0.13\n125.9\n0.0010\n\n\n[168.9,215.4)\n192.15\n12\n0.12\n46.5\n0.0026\n\n\n[215.4,255.8)\n235.60\n13\n0.13\n40.4\n0.0032\n\n\n[255.8,295.5)\n275.65\n12\n0.12\n39.7\n0.0030\n\n\n[295.5,312.3)\n303.90\n13\n0.13\n16.8\n0.0077\n\n\n[312.3,324.0)\n318.15\n12\n0.12\n11.7\n0.0103\n\n\n[324.0,343.8)\n333.90\n13\n0.13\n19.8\n0.0066\n\n\n[343.8,360.3]\n352.05\n12\n0.12\n16.5\n0.0073\n\n\n\n\n\n\n\nFrequenzeDensità\n\n\n\n\n\n\n\n\n\n\n\nAltezza = frequenza: i gruppi larghi sembrano pesare di più.\n\n\n\n\n\n\n\n\n\n\n\nAltezza = densità: l’area di ogni barra è la frequenza relativa."
+  },
+  {
     "objectID": "slides/02-descrittive.html#istogramma-autocalcolato",
     "href": "slides/02-descrittive.html#istogramma-autocalcolato",
     "title": "Statistica Medica",
@@ -920,6 +941,20 @@
     "text": "Box-plot (calcolo)\nUn’assunzione giornaliera di 43 mg/die di magnesio rappresenta un valore estremo\n\n\n\n\n  [1]  43.0  84.2 100.4 102.2 113.0 116.7 118.9 128.8 130.1\n [10] 144.3 151.5 152.3 163.0 168.9 169.4 181.1 189.5 197.5\n [19] 198.3 198.3 198.7 202.2 204.6 212.0 215.3 215.4 219.6\n [28] 222.0 226.2 228.0 234.3 234.4 236.4 239.9 241.7 245.9\n [37] 250.0 251.8 255.8 257.9 263.7 264.5 267.7 269.6 277.7\n [46] 279.7 281.1 285.3 285.8 288.9 295.5 297.6 297.8 299.0\n [55] 300.8 302.9 304.2 304.9 305.1 306.0 307.1 307.4 309.0\n [64] 312.3 317.1 317.8 318.4 320.1 320.2 320.4 320.5 321.1\n [73] 322.4 323.7 323.9 324.0 325.3 326.4 329.1 329.2 331.1\n [82] 332.6 333.0 334.3 338.1 340.3 341.3 343.4 343.8 344.9\n [91] 349.4 349.6 350.5 351.4 355.9 357.6 359.1 359.8 359.8\n[100] 360.3\n\n\n\nhh è la media tra l’osservazione (100*1/4)(100 * 1/4)ª e la ((100*1/4)+1)((100 * 1/4) + 1)ª, ovvero (215.3+215.4)/2=215.35(215.3+215.4) / 2 = 215.35\nHH è la media dell’osservazione (100*3/4)(100 * 3/4)ª e la ((100*3/4)+1)((100 * 3/4) + 1)ª, ovvero (323.9+324)/2=323.95(323.9+324) / 2 = 323.95\ni limiti per i valori estremi sono quindi: x&gt;323.95+1.5*(323.95−215.35)=486.85x &gt; 323.95 + 1.5 * (323.95 - 215.35) = 486.85 x&lt;215.35−1.5*(323.95−215.35)=52.45x &lt; 215.35 - 1.5 * (323.95 - 215.35) = 52.45\ni valori anomali sarebbero: x&gt;323.95+3*(323.95−215.35)=649.75x &gt; 323.95 + 3 * (323.95 - 215.35) = 649.75 x&lt;215.35−3*(323.95−215.35)=−110.45x &lt; 215.35 - 3 * (323.95 - 215.35) = -110.45 (valore negativo: un’assunzione non può essere negativa, quindi nessun valore anomalo inferiore)"
   },
   {
+    "objectID": "slides/02-descrittive.html#box-plot-il-grafico",
+    "href": "slides/02-descrittive.html#box-plot-il-grafico",
+    "title": "Statistica Medica",
+    "section": "Box-plot (il grafico)",
+    "text": "Box-plot (il grafico)\nIl box-plot dei 100 valori di magnesio, con quartili e limiti calcolati come sopra (la regola dei percentili vista a lezione)\n\n\n\n\n\n\n\n\n\n\nLa croce è la media (265.53). Tratteggiati i limiti per i valori estremi, punteggiati quelli per i valori anomali. Il magnesio assunto è una quantità e non può essere negativo: il limite inferiore per gli anomali (−110.45-110.45) si ferma a 0, quindi sotto non ci sono anomali possibili; sopra, nessun valore supera 649.75."
+  },
+  {
+    "objectID": "slides/02-descrittive.html#box-plot-e-istogramma",
+    "href": "slides/02-descrittive.html#box-plot-e-istogramma",
+    "title": "Statistica Medica",
+    "section": "Box-plot e istogramma",
+    "text": "Box-plot e istogramma\n\n\n\n\n\n\n\n\n\n\nOgni pezzo del box-plot contiene un quarto dei dati: stretto dove i dati sono fitti (istogramma alto), largo dove sono radi. Il baffo sinistro e il 43 sono la coda bassa a sinistra. Sotto la scatola i 100 valori, la croce è la media; tratteggiate grigie le soglie per gli estremi, punteggiate arancio quelle per gli anomali."
+  },
+  {
     "objectID": "slides/02-descrittive.html#dati-discreti-barre",
     "href": "slides/02-descrittive.html#dati-discreti-barre",
     "title": "Statistica Medica",
@@ -946,6 +981,13 @@
     "title": "Statistica Medica",
     "section": "Prima",
     "text": "Prima"
+  },
+  {
+    "objectID": "slides/02-descrittive.html#prima-i-tre-grafici-affiancati",
+    "href": "slides/02-descrittive.html#prima-i-tre-grafici-affiancati",
+    "title": "Statistica Medica",
+    "section": "Prima: i tre grafici affiancati",
+    "text": "Prima: i tre grafici affiancati"
   },
   {
     "objectID": "slides/02-descrittive.html#dopo",
@@ -1291,20 +1333,6 @@
     "text": "Definizione: evento e probabilità\nLo spazio degli eventi Ω\\Omega è l’insieme di tutti i possibili risultati di un esperimento probabilistico.\nUn evento è un qualsiasi insieme di risultati di un esperimento probabilistico (ovvero, un sottoinsieme di Ω\\Omega).\nUn risultato di un esperimento probabilistico verifica un evento se ne fa parte.\nLa probabilità di un evento è la frequenza relativa dei risultati che lo definiscono, valutata su infinite ripetizioni dell’esperimento probabilistico.\nEsempio\n\nEsperimento: misura della pressione diastolica (DBP) di una persona presa a caso, in un determinato momento, nella popolazione.\nSpazio degli eventi Ω\\Omega: ogni possibile misura di DBP.\nEvento AA : DBP ≥95\\geq 95 mmHg.\nRisultato (mio, ora): DBP =70= 70 mmHg. (Non fa parte dell’evento, quindi non lo verifica)\nProbabilità di AA : misurando la DBP, ora, a tutta la popolazione, la porzione di persone con DBP ≥95\\geq 95 mmHg."
   },
   {
-    "objectID": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi",
-    "href": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi",
-    "title": "Statistica Medica",
-    "section": "Proprietà: eventi mutuamente esclusivi",
-    "text": "Proprietà: eventi mutuamente esclusivi\nDue eventi AA e BB si dicono mutuamente esclusivi se non possono verificarsi contemporaneamente.\nEsempio\nSiano (xx la DBP):\n\nC={x≥90}C = \\{x \\geq 90 \\}\nD={75≤x≤100}D = \\{75 \\leq x \\leq 100 \\}\n\nAllora in questo caso:\nCC e DD non sono mutuamente esclusivi, in quanto entrambi si verificano quando 90≤x≤10090 \\leq x \\leq 100."
-  },
-  {
-    "objectID": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi-1",
-    "href": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi-1",
-    "title": "Statistica Medica",
-    "section": "Proprietà: eventi mutuamente esclusivi",
-    "text": "Proprietà: eventi mutuamente esclusivi\nDue eventi AA e BB si dicono mutuamente esclusivi se non possono verificarsi contemporaneamente.\nEsempio\nSiano:\n\nxx la DBP.\nCC l’evento (x≥90x \\geq 90)\nDD l’evento (75≤x≤10075\\leq x\\leq 100).\n\nAllora in questo caso:\nCC e DD non sono mutuamente esclusivi, in quanto entrambi si verificano quando 90≤x≤10090 \\leq x \\leq 100."
-  },
-  {
     "objectID": "slides/03-probabilita.html#notazione-unione",
     "href": "slides/03-probabilita.html#notazione-unione",
     "title": "Statistica Medica",
@@ -1317,6 +1345,20 @@
     "title": "Statistica Medica",
     "section": "Eventi e spazio Ω\\Omega",
     "text": "Eventi e spazio Ω\\Omega"
+  },
+  {
+    "objectID": "slides/03-probabilita.html#proprietà-della-probabilità",
+    "href": "slides/03-probabilita.html#proprietà-della-probabilità",
+    "title": "Statistica Medica",
+    "section": "Proprietà della probabilità",
+    "text": "Proprietà della probabilità\nLa probabilità di un evento EE, indicata come P(E)P(E), soddisfa sempre la condizione\n0≤P(E)≤10 \\leq P(E) \\leq 1\nSe AA e BB sono due eventi che non possono verificarsi contemporaneamente, la probabilità che si verifichi AA o BB è la somma delle loro probabilità:\nP(A∪B)=P(A)+P(B)P(A \\cup B) = P(A) + P(B)\nEsempio\nSiano (xx la DBP):\n\nA={x&lt;90}A = \\{x &lt; 90 \\}, DBP normale\nB={90≤x&lt;95}B = \\{90 \\leq x &lt; 95 \\}, DBP borderline\nC=A∪B={x&lt;95}C = A \\cup B = \\{x &lt; 95 \\}\n\nSe:\n\nP(A)=0.7P(A)=0.7\nP(B)=0.1P(B)=0.1\n\nAllora: P(C)=P(A∪B)=P(A)+P(B)=0.7+0.1=0.8P(C) = P(A \\cup B) = P(A) + P(B) = 0.7 + 0.1 = 0.8."
+  },
+  {
+    "objectID": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi",
+    "href": "slides/03-probabilita.html#proprietà-eventi-mutuamente-esclusivi",
+    "title": "Statistica Medica",
+    "section": "Proprietà: eventi mutuamente esclusivi",
+    "text": "Proprietà: eventi mutuamente esclusivi\nDue eventi AA e BB si dicono mutuamente esclusivi se non possono verificarsi contemporaneamente.\nEsempio\nSiano (xx la DBP):\n\nC={x≥90}C = \\{x \\geq 90 \\}\nD={75≤x≤100}D = \\{75 \\leq x \\leq 100 \\}\n\nAllora in questo caso:\nCC e DD non sono mutuamente esclusivi, in quanto entrambi si verificano quando 90≤x≤10090 \\leq x \\leq 100."
   },
   {
     "objectID": "slides/03-probabilita.html#notazione-intersezione",
@@ -2093,14 +2135,14 @@
     "href": "corsi/2026_ortottica_padova.html",
     "title": "Statistica Medica — Corrado Lanera",
     "section": "",
-    "text": "Giorno\nInizio\nOre\nTema\nDiapositive\n\n\n\n\n2026-11-10\n13:30\n4\nIntro e info\nIntro e info\n\n\n2026-11-10\n\n\nR e RStudio (opzionale)\nR e RStudio\n\n\n2026-11-10\n\n\nDescrittive (sommatoria, tipi di dati, unità statistica, media, mediana, moda, range massimale, varianza, deviazione standard)\nDescrittive\n\n\n2026-11-13\n9:30\n4\nDescrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre)\nDescrittive\n\n\n2026-11-17\n13:00\n4\nProbabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità, teo. somma, indipendenza, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo bayes base)\nProbabilità\n\n\n2026-11-24\n(13:00)\n(4)\nProbabilità/Distribuzioni\nDistribuzioni\n\n\n2026-12-01\n(13:00)\n(4)\nInferenza (IC e p-value)\nInferenza\n\n\n\n\nFra parentesi l’ora di inizio e le ore previste, da confermare.\nMoodle: bit.ly/ortottica-26-moodle"
+    "text": "Giorno\nInizio\nOre\nTema\nDiapositive\n\n\n\n\n2026-11-10\n13:30\n4\nIntro e info\nIntro e info\n\n\n2026-11-10\n\n\nR e RStudio (opzionale)\nR e RStudio\n\n\n2026-11-10\n\n\nDescrittive (sommatoria, tipi di dati, unità statistica, media, mediana, moda, range massimale, varianza, deviazione standard)\nDescrittive\n\n\n2026-11-13\n9:30\n4\nDescrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre)\nDescrittive\n\n\n2026-11-17\n13:00\n4\nProbabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità, teo. somma, indipendenza, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo bayes base)\nProbabilità\n\n\n2026-11-24\n13:35\n2h40\nProbabilità (fino a teo. Bayes)\nProbabilità\n\n\n2026-12-01\n(12:30)\n(3h45)\nDistribuzioni\nDistribuzioni\n\n\n2026-12-01\n\n\nInferenza (IC)\nInferenza\n\n\n\n\nFra parentesi l’ora di inizio e le ore previste, da confermare.\nMoodle: bit.ly/ortottica-26-moodle"
   },
   {
     "objectID": "corsi/2026_ortottica_padova.html#cdl-ortottica-i-anno-i-semestre-a.a.-2026-27---padova",
     "href": "corsi/2026_ortottica_padova.html#cdl-ortottica-i-anno-i-semestre-a.a.-2026-27---padova",
     "title": "Statistica Medica — Corrado Lanera",
     "section": "",
-    "text": "Giorno\nInizio\nOre\nTema\nDiapositive\n\n\n\n\n2026-11-10\n13:30\n4\nIntro e info\nIntro e info\n\n\n2026-11-10\n\n\nR e RStudio (opzionale)\nR e RStudio\n\n\n2026-11-10\n\n\nDescrittive (sommatoria, tipi di dati, unità statistica, media, mediana, moda, range massimale, varianza, deviazione standard)\nDescrittive\n\n\n2026-11-13\n9:30\n4\nDescrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre)\nDescrittive\n\n\n2026-11-17\n13:00\n4\nProbabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità, teo. somma, indipendenza, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo bayes base)\nProbabilità\n\n\n2026-11-24\n(13:00)\n(4)\nProbabilità/Distribuzioni\nDistribuzioni\n\n\n2026-12-01\n(13:00)\n(4)\nInferenza (IC e p-value)\nInferenza\n\n\n\n\nFra parentesi l’ora di inizio e le ore previste, da confermare.\nMoodle: bit.ly/ortottica-26-moodle"
+    "text": "Giorno\nInizio\nOre\nTema\nDiapositive\n\n\n\n\n2026-11-10\n13:30\n4\nIntro e info\nIntro e info\n\n\n2026-11-10\n\n\nR e RStudio (opzionale)\nR e RStudio\n\n\n2026-11-10\n\n\nDescrittive (sommatoria, tipi di dati, unità statistica, media, mediana, moda, range massimale, varianza, deviazione standard)\nDescrittive\n\n\n2026-11-13\n9:30\n4\nDescrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre)\nDescrittive\n\n\n2026-11-17\n13:00\n4\nProbabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità, teo. somma, indipendenza, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo bayes base)\nProbabilità\n\n\n2026-11-24\n13:35\n2h40\nProbabilità (fino a teo. Bayes)\nProbabilità\n\n\n2026-12-01\n(12:30)\n(3h45)\nDistribuzioni\nDistribuzioni\n\n\n2026-12-01\n\n\nInferenza (IC)\nInferenza\n\n\n\n\nFra parentesi l’ora di inizio e le ore previste, da confermare.\nMoodle: bit.ly/ortottica-26-moodle"
   },
   {
     "objectID": "info.html",
@@ -2115,75 +2157,5 @@
     "title": "Statistica Medica — Corrado Lanera",
     "section": "",
     "text": "Corrado Lanera\nE-mail: Corrado.Lanera@ubep.unipd.it\nRicevimento: bit.ly/statmed-cl-ricevimento\nPosit Cloud (RStudio online): bit.ly/statmed-cl-rstudio"
-  },
-  {
-    "objectID": "slides/02-descrittive.html#istogramma-dalla-tabella-al-grafico",
-    "href": "slides/02-descrittive.html#istogramma-dalla-tabella-al-grafico",
-    "title": "Statistica Medica",
-    "section": "Istogramma: dalla tabella al grafico",
-    "text": "Istogramma: dalla tabella al grafico\n\n\n\n\n\n\n\n\nGruppo\nmim_i\nfif_i\nfi/nf_i/n\naia_i\nDensità\n\n\n\n\n[ 43.0,168.9)\n105.95\n13\n0.13\n125.9\n0.0010\n\n\n[168.9,215.4)\n192.15\n12\n0.12\n46.5\n0.0026\n\n\n[215.4,255.8)\n235.60\n13\n0.13\n40.4\n0.0032\n\n\n[255.8,295.5)\n275.65\n12\n0.12\n39.7\n0.0030\n\n\n[295.5,312.3)\n303.90\n13\n0.13\n16.8\n0.0077\n\n\n[312.3,324.0)\n318.15\n12\n0.12\n11.7\n0.0103\n\n\n[324.0,343.8)\n333.90\n13\n0.13\n19.8\n0.0066\n\n\n[343.8,360.3]\n352.05\n12\n0.12\n16.5\n0.0073\n\n\n\n\n\n\n\nFrequenzeDensità\n\n\n\n\n\n\n\n\n\n\n\nAltezza = frequenza: i gruppi larghi sembrano pesare di più.\n\n\n\n\n\n\n\n\n\n\n\nAltezza = densità: l’area di ogni barra è la frequenza relativa."
-  },
-  {
-    "objectID": "slides/02-descrittive.html#box-plot-il-grafico",
-    "href": "slides/02-descrittive.html#box-plot-il-grafico",
-    "title": "Statistica Medica",
-    "section": "Box-plot (il grafico)",
-    "text": "Box-plot (il grafico)\nIl box-plot dei 100 valori di magnesio, con quartili e limiti calcolati come sopra (la regola dei percentili vista a lezione)\n\n\n\n\n\n\n\n\n\n\nLa croce è la media (265.53). Tratteggiati i limiti per i valori estremi, punteggiati quelli per i valori anomali. Il magnesio assunto è una quantità e non può essere negativo: il limite inferiore per gli anomali (−110.45-110.45) si ferma a 0, quindi sotto non ci sono anomali possibili; sopra, nessun valore supera 649.75."
-  },
-  {
-    "objectID": "slides/02-descrittive.html#prima-tutti-e-tre-insieme",
-    "href": "slides/02-descrittive.html#prima-tutti-e-tre-insieme",
-    "title": "Statistica Medica",
-    "section": "Prima: tutti e tre insieme",
-    "text": "Prima: tutti e tre insieme"
-  },
-  {
-    "objectID": "slides/02-descrittive.html#range-interquartile-iqr",
-    "href": "slides/02-descrittive.html#range-interquartile-iqr",
-    "title": "Statistica Medica",
-    "section": "Range interquartile (IQR)",
-    "text": "Range interquartile (IQR)\nIQR=Q3−Q1\\text{IQR} = Q_3 - Q_1\n\n\n\n\n\n\n\n\n\n\nRange massimale\nIQR\n\n\n\n\nDefinizione\nmassimo − minimo\nQ3−Q1Q_3 - Q_1\n\n\nChe cosa contiene\ntutte le osservazioni (100%)\nil 50% centrale delle osservazioni, fra Q1Q_1 e Q3Q_3\n\n\nMagnesio (n=100n = 100)\n360.3 − 43 = 317.3\n323.95 − 215.35 = 108.6\n\n\nSe il 43 fosse scritto 4.3\n360.3 − 4.3 = 356\n323.95 − 215.35 = 108.6 (non cambia)\n\n\nValori estremi\nmolto sensibile\nnon sensibile"
-  },
-  {
-    "objectID": "slides/02-descrittive.html#box-plot-e-istogramma-la-stessa-distribuzione",
-    "href": "slides/02-descrittive.html#box-plot-e-istogramma-la-stessa-distribuzione",
-    "title": "Statistica Medica",
-    "section": "Box-plot e istogramma: la stessa distribuzione",
-    "text": "Box-plot e istogramma: la stessa distribuzione\n\n\n\n\n\n\n\n\n\n\nOgni pezzo del box-plot contiene un quarto dei dati: stretto dove i dati sono fitti (istogramma alto), largo dove sono radi. Il baffo sinistro e il 43 sono la coda bassa a sinistra. Sotto la scatola i 100 valori, la croce è la media; tratteggiate grigie le soglie per gli estremi, punteggiate arancio quelle per gli anomali."
-  },
-  {
-    "objectID": "slides/02-descrittive.html#istogramma-tabella-e-grafico",
-    "href": "slides/02-descrittive.html#istogramma-tabella-e-grafico",
-    "title": "Statistica Medica",
-    "section": "Istogramma: tabella e grafico",
-    "text": "Istogramma: tabella e grafico\n\n\n\n\n\n\n\n\nGruppo\nmim_i\nfif_i\nfi/nf_i/n\naia_i\nDensità\n\n\n\n\n[ 43.0,168.9)\n105.95\n13\n0.13\n125.9\n0.0010\n\n\n[168.9,215.4)\n192.15\n12\n0.12\n46.5\n0.0026\n\n\n[215.4,255.8)\n235.60\n13\n0.13\n40.4\n0.0032\n\n\n[255.8,295.5)\n275.65\n12\n0.12\n39.7\n0.0030\n\n\n[295.5,312.3)\n303.90\n13\n0.13\n16.8\n0.0077\n\n\n[312.3,324.0)\n318.15\n12\n0.12\n11.7\n0.0103\n\n\n[324.0,343.8)\n333.90\n13\n0.13\n19.8\n0.0066\n\n\n[343.8,360.3]\n352.05\n12\n0.12\n16.5\n0.0073\n\n\n\n\n\n\n\nFrequenzeDensità\n\n\n\n\n\n\n\n\n\n\n\nAltezza = frequenza: i gruppi larghi sembrano pesare di più.\n\n\n\n\n\n\n\n\n\n\n\nAltezza = densità: l’area di ogni barra è la frequenza relativa."
-  },
-  {
-    "objectID": "slides/02-descrittive.html#box-plot-e-istogramma",
-    "href": "slides/02-descrittive.html#box-plot-e-istogramma",
-    "title": "Statistica Medica",
-    "section": "Box-plot e istogramma",
-    "text": "Box-plot e istogramma\n\n\n\n\n\n\n\n\n\n\nOgni pezzo del box-plot contiene un quarto dei dati: stretto dove i dati sono fitti (istogramma alto), largo dove sono radi. Il baffo sinistro e il 43 sono la coda bassa a sinistra. Sotto la scatola i 100 valori, la croce è la media; tratteggiate grigie le soglie per gli estremi, punteggiate arancio quelle per gli anomali."
-  },
-  {
-    "objectID": "slides/02-descrittive.html#prima-i-tre-grafici-affiancati",
-    "href": "slides/02-descrittive.html#prima-i-tre-grafici-affiancati",
-    "title": "Statistica Medica",
-    "section": "Prima: i tre grafici affiancati",
-    "text": "Prima: i tre grafici affiancati"
-  },
-  {
-    "objectID": "slides/02-descrittive.html#formula-alternativa-non-usatela",
-    "href": "slides/02-descrittive.html#formula-alternativa-non-usatela",
-    "title": "Statistica Medica",
-    "section": "Formula alternativa: non usatela",
-    "text": "Formula alternativa: non usatela\nSe l’ultimo valore fosse 228 invece di 226, la media sarebbe 200.4, e la varianza vera 366.8. Arrotondando la media a 200:\n\n\n\n\n\n\n\n\n\n\nCalcolo con la media arrotondata\ns2s^2\n\n\n\n\nDefinizione\n(−23)2+(−7)2+(−5)2+92+2824=14684\\dfrac{(-23)^2 + (-7)^2 + (-5)^2 + 9^2 + 28^2}{4} = \\dfrac{1468}{4}\n367\n\n\nFormula alternativa\n202268−5×20024=22684\\dfrac{202268 - 5 \\times 200^2}{4} = \\dfrac{2268}{4}\n567\n\n\n\n\nCon la definizione, arrotondare la media sposta di poco il risultato; con la formula alternativa lo stravolge, perché sottrae due numeri grandi e quasi uguali.\n\nSe trovate questa formula, o vi suggeriscono di usarla, NON usatela: usate sempre la definizione."
-  },
-  {
-    "objectID": "slides/03-probabilita.html#proprietà-della-probabilità",
-    "href": "slides/03-probabilita.html#proprietà-della-probabilità",
-    "title": "Statistica Medica",
-    "section": "Proprietà della probabilità",
-    "text": "Proprietà della probabilità\nLa probabilità di un evento EE, indicata come P(E)P(E), soddisfa sempre la condizione\n0≤P(E)≤10 \\leq P(E) \\leq 1\nSe AA e BB sono due eventi che non possono verificarsi contemporaneamente, la probabilità che si verifichi AA o BB è la somma delle loro probabilità:\nP(A∪B)=P(A)+P(B)P(A \\cup B) = P(A) + P(B)\nEsempio\nSiano (xx la DBP):\n\nA={x&lt;90}A = \\{x &lt; 90 \\}, DBP normale\nB={90≤x&lt;95}B = \\{90 \\leq x &lt; 95 \\}, DBP borderline\nC=A∪B={x&lt;95}C = A \\cup B = \\{x &lt; 95 \\}\n\nSe:\n\nP(A)=0.7P(A)=0.7\nP(B)=0.1P(B)=0.1\n\nAllora: P(C)=P(A∪B)=P(A)+P(B)=0.7+0.1=0.8P(C) = P(A \\cup B) = P(A) + P(B) = 0.7 + 0.1 = 0.8."
   }
 ]
