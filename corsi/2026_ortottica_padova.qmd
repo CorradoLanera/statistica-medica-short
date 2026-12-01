@@ -13,10 +13,8 @@ tbl-colwidths: [14, 10, 7, 54, 15]
 | 2026-11-13 | 9:30 | 4 | Descrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre) | [Descrittive](../slides/02-descrittive.html) |
 | 2026-11-17 | 13:00 | 4 | Probabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità, teo. somma, indipendenza, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo bayes base) | [Probabilità](../slides/03-probabilita.html) |
 | 2026-11-24 | 13:35 | 2h40 | Distribuzioni (variabile casuale, modelli discreti, massa, valore atteso, varianza, binomiale, coeff. binomiale, Poisson) | [Distribuzioni](../slides/04-distribuzioni.html) |
-| 2026-12-01 | (12:30) | \(3h45\) | Distribuzioni | [Distribuzioni](../slides/04-distribuzioni.html) |
-| 2026-12-01 |  |  | Inferenza (IC) | [Inferenza](../slides/05-ic_p.html) |
+| 2026-12-01 | 12:30 | 3h45 | Distribuzioni (modelli continui, probabilità cumulativa, parametri e statistiche, normale, normale standard) | [Distribuzioni](../slides/04-distribuzioni.html) |
+| 2026-12-01 |  |  | Inferenza (campioni e popolazioni, stima puntuale, errore standard, teo. limite centrale, IC, t di Student) | [Inferenza](../slides/05-ic_p.html) |
 :::
-
-Fra parentesi l'ora di inizio e le ore previste, da confermare.
 
 Moodle: [bit.ly/ortottica-26-moodle](https://bit.ly/ortottica-26-moodle)
