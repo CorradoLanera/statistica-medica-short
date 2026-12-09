@@ -13,7 +13,7 @@ tbl-colwidths: [14, 10, 7, 54, 15]
 | 2026-11-18 | 8:30 | 4 | Descrittive (percentili, quartili, accorpamenti, media ponderata, istogramma, box-plot, grafici a barre) | [Descrittive](../slides/02-descrittive.html) |
 | 2026-11-18 |  |  | Probabilità (spazio degli eventi, evento, probabilità freq., mutuamente esclusivi, operazioni tra insiemi e probabilità) | [Probabilità](../slides/03-probabilita.html) |
 | 2026-12-02 | 8:30 | 3h45 | Probabilità (indipendenza, teo. somma, condizionamento, teo. prob. tot., RR, test screening, sens, spec, ppv, pnv, teo. Bayes, due test in sequenza) | [Probabilità](../slides/03-probabilita.html) |
-| 2026-12-09 | 8:30 | 3h30 | Distribuzioni (variabile casuale, modelli discreti, massa, valore atteso, varianza, binomiale, coeff. binomiale, Poisson, modelli continui, probabilità cumulativa, parametri e statistiche, normale, normale standard, esercizi sulla normale standard) | [Distribuzioni](../slides/04-distribuzioni.html) |
+| 2026-12-09 | 8:30 | 4h15 | Distribuzioni (variabile casuale, modelli discreti, massa, valore atteso, varianza, binomiale, coeff. binomiale, Poisson, modelli continui, probabilità cumulativa, parametri e statistiche, normale, normale standard, esercizi sulla normale standard) | [Distribuzioni](../slides/04-distribuzioni.html) |
 | 2026-12-16 | (8:30) | \(4\) | Inferenza (IC e p-value) | [Inferenza](../slides/05-ic_p.html) |
 :::
 
