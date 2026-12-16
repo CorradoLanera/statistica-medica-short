@@ -1187,14 +1187,14 @@ Per voi: <img src="img/bit.ly_statmed-sondaggio-pvalue.png" width="300px" style=
 
 ::: {.text-left}
 
-_Mathematical conventions are just that, conventions. They differ by field of mathematics. Don’t ask us why **matrix rows** **[are numbered down]{.orange}** but **graphs** **[are numbered up]{.orange}** the **y axis**, nor why **x [comes before]{.orange} y** but **row [before]{.orange} column**. But the matrix layout has always seemed illogical to me._
+_It consists of asking in your own mind,<br>on hearing any scientific **explanation** or **theory** put forward,<br>“But sir, what **[experiment]{.orange}** could **[disprove]{.orange}** your **hypothesis**?”; or,<br>on hearing a scientific **experiment** described,<br>“But sir, what **[hypothesis]{.orange}** does your **experiment** **[disprove]{.orange}**?”_
 
 :::
 
 
 ::: {.text-right}
 
-—Brian D. Ripley<br>08/2004 - R-help<br>
+—John R. Platt<br>Strong Inference, Science 1964<br>
 
 :::
 
