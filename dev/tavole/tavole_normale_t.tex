@@ -1,0 +1,151 @@
+% Tavole da stampare su un foglio A4 fronte/retro:
+% fronte, funzione di ripartizione della normale standard e valori critici di Z;
+% retro, valori critici della t di Student.
+% I valori stanno in tab_*.tex, generati da genera_tavole.R (istruzioni lì).
+\documentclass[10pt]{article}
+\usepackage[a4paper,hmargin=11mm,top=9mm,bottom=7mm,includefoot,footskip=5mm]{geometry}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmathfont{Latin Modern Math}
+\usepackage[italian]{babel}
+\usepackage{xcolor}
+\definecolor{statmed}{HTML}{03A696}
+\definecolor{arancio}{HTML}{E07000}
+\definecolor{grigio}{gray}{0.42}
+\usepackage{array,booktabs,colortbl}
+\usepackage{siunitx}
+\sisetup{group-digits=none}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{\scriptsize\color{grigio}Statistica Medica, bit.ly/cl-statmed.
+  Valori calcolati con R (pnorm, qnorm, qt), a 4 cifre significative.}
+\setlength{\parindent}{0pt}
+
+% filetto sottile fra gruppi di righe, senza spazio in più
+\newcommand{\gruppo}{\arrayrulecolor{gray!55}\hline\arrayrulecolor{black}}
+
+\newcommand{\titolo}[1]{{\LARGE\bfseries\color{statmed!70!black}#1}\par}
+
+\begin{document}
+
+% ------------------------------------------------------------- fronte
+\titolo{Normale standard: funzione di ripartizione}
+\vspace{1mm}
+
+\begin{minipage}[t]{0.6\textwidth}
+  \vspace{0pt}
+  {\Large$\Phi(z) = P(Z < z)$}
+
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=\linewidth, height=60mm,
+        axis x line=bottom, axis y line=none,
+        xmin=-3.7, xmax=3.9, ymin=0, ymax=0.43,
+        xtick={-1,0,1,1.6},
+        xticklabels={$-1$,$0$,$1$,{\color{arancio}$\symbfit{z}$}},
+        tick label style={font=\large},
+        xlabel={$Z$}, xlabel style={at={(1,0)}, anchor=west, font=\large},
+        samples=200, clip=false,
+      ]
+      \addplot[draw=none, fill=statmed!28, domain=-3.6:1.6]
+        {exp(-x^2/2)/sqrt(2*pi)} \closedcycle;
+      \addplot[very thick, statmed!75!black, domain=-3.6:3.6]
+        {exp(-x^2/2)/sqrt(2*pi)};
+      \draw[thick, arancio] (axis cs:1.6,0) -- (axis cs:1.6,{exp(-1.6^2/2)/sqrt(2*pi)});
+      \node[font=\Large] at (axis cs:-0.15,0.14) {$\Phi(z)$};
+    \end{axis}
+  \end{tikzpicture}
+
+  \vspace{1mm}
+  \small
+  Riga: unità e decimi di $z$; colonna: centesimi.\\
+  Esempio: $\Phi(1.96)$, riga 1.9 e colonna 0.06: 0.9750.\\
+  Per $z$ negativi: $\Phi(-z) = 1 - \Phi(z)$.
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.36\textwidth}
+  \vspace{0pt}
+  \centering
+  {\large\bfseries Valori critici di $Z$}\par
+  \vspace{0.5mm}
+  $P(Z > z_{1-\alpha}) = \alpha$\par
+  \vspace{1mm}
+  \small
+  \renewcommand{\arraystretch}{0.98}
+  \input{tab_z.tex}\par
+  \vspace{0.5mm}
+  \footnotesize Due code: si usa $\alpha/2$.\\
+  Es.\ $\alpha = 0.05$: $\alpha/2 = 0.025$, $z_{0.975} = 1.960$.
+\end{minipage}
+
+\vfill
+\begin{center}
+  \renewcommand{\arraystretch}{1.0}
+  \setlength{\tabcolsep}{8pt}
+  \input{tab_normale.tex}\par
+  \vspace{1mm}
+  \footnotesize Da $z = 3.90$ in poi $\Phi(z) > 0.99995$: a 4 cifre significative è 1.000.
+\end{center}
+\vfill
+
+\newpage
+% -------------------------------------------------------------- retro
+\titolo{t di Student: valori critici}
+\vspace{1mm}
+
+\begin{minipage}[t]{0.5\textwidth}
+  \vspace{0pt}
+  \begin{tikzpicture}
+    \begin{axis}[
+        width=\linewidth, height=40mm,
+        axis x line=bottom, axis y line=none,
+        xmin=-4.2, xmax=4.4, ymin=0, ymax=0.42,
+        xtick={0,2.132},
+        xticklabels={$0$,{\color{arancio}$t_{gl,\,1-\alpha}$}},
+        tick label style={font=\normalsize},
+        xlabel={$T$}, xlabel style={at={(1,0)}, anchor=west, font=\large},
+        legend style={draw=none, fill=none, font=\small, at={(0,1)}, anchor=north west},
+        legend cell align=left,
+        samples=200, clip=false,
+      ]
+      \addplot[draw=none, fill=arancio!35, domain=2.132:4.2, forget plot]
+        {0.375*(1+x^2/4)^(-2.5)} \closedcycle;
+      \addplot[very thick, statmed!75!black, domain=-4.2:4.2]
+        {0.375*(1+x^2/4)^(-2.5)};
+      \addlegendentry{$t_{gl}$}
+      \addplot[thick, dashed, gray, domain=-4.2:4.2]
+        {exp(-x^2/2)/sqrt(2*pi)};
+      \addlegendentry{$N(0,1)$}
+      \node[font=\Large, arancio!80!black] (a) at (axis cs:3.3,0.13) {$\alpha$};
+      \draw[-stealth, arancio!80!black] (a) -- (axis cs:2.55,0.03);
+    \end{axis}
+  \end{tikzpicture}
+\end{minipage}%
+\hfill
+\begin{minipage}[t]{0.47\textwidth}
+  \vspace{1mm}
+  {\Large$P(T_{gl} > t_{gl,\,1-\alpha}) = \alpha$}\par
+  \vspace{1.5mm}
+  \small
+  Riga: gradi di libertà (gl). Colonna: $\alpha$, area a destra.\\
+  Due code: colonna $\alpha/2$. Es.\ IC al 95\% con $n = 10$:\\
+  gl $= 9$, $\alpha/2 = 0.025$, $t_{9,\,0.975} = 2.262$.\\
+  Coda sinistra: $t_{gl,\,\alpha} = -t_{gl,\,1-\alpha}$.\\
+  gl non in tabella: si usa la riga dei gl inferiori più vicini.\\
+  Riga $\infty$: i valori della normale standard.
+\end{minipage}
+
+\vfill
+\begin{center}
+  \footnotesize
+  \renewcommand{\arraystretch}{0.97}
+  \setlength{\tabcolsep}{4.8pt}
+  \input{tab_t.tex}
+\end{center}
+\vfill
+
+\end{document}

@@ -11,3 +11,8 @@
 **/*.quarto_ipynb
 /_freeze/
 docs/_freeze/
+
+# build LaTeX delle tavole (il PDF si copia in slides/)
+dev/tavole/*.aux
+dev/tavole/*.log
+dev/tavole/*.pdf
