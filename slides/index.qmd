@@ -4,6 +4,7 @@ sidebar: false
 listing:
   type: table
   fields: [date, title, subtitle, author]
+  sort: false
   contents:
     - 00-intro_and_info.qmd
     - 01-r_rstudio.qmd
@@ -11,6 +12,9 @@ listing:
     - 03-probabilita.qmd
     - 04-distribuzioni.qmd
     - 05-ic_p.qmd
+    - path: tavole_normale_t.pdf
+      title: "Tavole: normale e t di Student"
+      subtitle: "Φ(z), valori critici di Z e della t; un foglio A4 da stampare fronte/retro (PDF)"
     - path: tavole_a_negpos.pdf
       title: "Tavole statistiche"
       subtitle: "Normale standardizzata, t di Student, Chi-quadrato, F (PDF)"
